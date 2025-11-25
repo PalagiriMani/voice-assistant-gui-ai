@@ -1,0 +1,22 @@
+sounddevice
+scipy
+SpeechRecognition
+requests
+python-dotenv
+edge-tts
+keyboard
+Pillow
+pvporcupine
+pyaudio
+pipwin
+tk
+huggingface_hub
+playsound
+
+Note:
+
+tk is built in Windows, but included for safety
+
+pipwin helps install PyAudio if needed
+
+pvporcupine is optional (wake word), but included
